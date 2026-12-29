@@ -1,0 +1,13 @@
+[package]
+name = "organizador-de-arquivos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dioxus = { version = "0.7" }
+lucide-dioxus = { version = "3.63.0", features = ["files", "text"] }
+rfd = "0.18.0"
+
+[features]
+default = ["desktop"]
+desktop = ["dioxus/desktop"]
